@@ -19,7 +19,7 @@ kind: Deployment
 metadata:
   name: sample
 spec:
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
       app: sample
